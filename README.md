@@ -1,9 +1,12 @@
-<div align="center">
-  <img src="assets/logo.png" width="140" alt="CanvasSimple Logo">
+<p align="center">
+  <img src="./assets/logo.png" width="140" alt="CanvasSimple Logo">
+</p>
 
-  <h1>CanvasSimple</h1>
-  <p>A simple, lightweight desktop drawing application.</p>
-</div>
+<h1 align="center">CanvasSimple</h1>
+
+<p align="center">
+  A simple, lightweight desktop drawing application.
+</p>
 
 # CanvasSimple
 
