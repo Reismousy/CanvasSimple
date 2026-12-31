@@ -1,7 +1,14 @@
-<p align="center">
-  <img src="./assets/logo.png" width="140" alt="CanvasSimple Logo">
-</p>
+<div align="center">
+  <img src="./canvassimple-icon.png" width="140" alt="CanvasSimple Logo">
 
+  <h1>CanvasSimple</h1>
+
+  <p>
+    A simple, lightweight desktop drawing application built with JavaScript and Tauri.
+  </p>
+</div>
+
+---
 # CanvasSimple
 
 A simple, lightweight desktop drawing application built with JavaScript and Tauri.
