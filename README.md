@@ -2,12 +2,6 @@
   <img src="./assets/logo.png" width="140" alt="CanvasSimple Logo">
 </p>
 
-<h1 align="center">CanvasSimple</h1>
-
-<p align="center">
-  A simple, lightweight desktop drawing application.
-</p>
-
 # CanvasSimple
 
 A simple, lightweight desktop drawing application built with JavaScript and Tauri.
