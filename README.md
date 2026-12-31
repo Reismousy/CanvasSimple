@@ -61,6 +61,9 @@ Here is a look at CanvasSimple in action.
 - Zoom in and out.
 - Reset zoom.
 - Fit drawing to the canvas.
+- Clear the entire canvas with the Clear Canvas button.
+- Confirmation prompt before clearing the canvas.
+- Restore cleared drawings using Undo.
 - Move and resize selected objects.
 - Maintain proportions while resizing with Shift.
 
