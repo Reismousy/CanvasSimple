@@ -17,6 +17,7 @@ app.innerHTML = `
         <button class="file-button" id="open-project-button">Open project</button>
         <button class="file-button" id="save-project-button">Save project</button>
         <button class="file-button save-button" id="save-button">Export PNG</button>
+        <button class="file-button" id="clear-canvas-button" title="Clear the entire canvas">Clear Canvas</button>
         <input type="file" id="image-input" accept="image/png,image/jpeg,image/webp" hidden />
         <input type="file" id="project-input" accept=".json,application/json" hidden />
       </div>
@@ -153,6 +154,10 @@ brushSize.addEventListener('input', () => {
 
 document.querySelector('#undo-button').addEventListener('click', canvasAPI.undo);
 document.querySelector('#redo-button').addEventListener('click', canvasAPI.redo);
+document.querySelector('#clear-canvas-button').addEventListener('click', () => {
+  const confirmed = window.confirm('Are you sure you want to clear the entire canvas?');
+  if (confirmed) canvasAPI.clearCanvas();
+});
 document.querySelector('#save-button').addEventListener('click', canvasAPI.saveImage);
 document.querySelector('#save-project-button').addEventListener('click', canvasAPI.saveProject);
 document.querySelector('#copy-button').addEventListener('click', canvasAPI.copySelected);

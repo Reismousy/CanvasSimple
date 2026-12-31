@@ -645,6 +645,29 @@ export function initializeCanvas() {
     render();
   }
 
+  function clearCanvas() {
+    // Avoid creating an unnecessary history entry when the canvas is already empty.
+    if (objects.length === 0 && !isDrawing) return;
+
+    objects = [];
+    selectedIndex = -1;
+    clipboardObject = null;
+
+    // Stop any in-progress interaction so it cannot reappear after clearing.
+    isDrawing = false;
+    isMovingSelection = false;
+    isResizingSelection = false;
+    resizeState = null;
+    startPoint = null;
+    currentPoint = null;
+    currentPath = [];
+    moveStart = null;
+    pendingTextPoint = null;
+
+    saveHistory();
+    render();
+  }
+
   function deselect() {
     selectedIndex = -1;
     render();
@@ -862,6 +885,7 @@ export function initializeCanvas() {
     copySelected,
     paste,
     deleteSelected,
+    clearCanvas,
     deselect,
     setColor(color) { currentColor = color; },
     setBackground(color) { backgroundColor = color; render(); scheduleAutosave(); },
