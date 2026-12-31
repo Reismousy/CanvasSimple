@@ -27,6 +27,15 @@ What began as a small idea gradually turned into a functional desktop drawing ap
 
 This project is also an opportunity to learn more about JavaScript, frontend development, desktop applications, and working with AI as a development tool.
 
+## Screenshots
+
+Here is a look at CanvasSimple in action.
+
+<div align="center">
+  <img src="./canvassimple-preview.png" width="800" alt="CanvasSimple Application Preview">
+  <p><i>CanvasSimple – Main application interface</i></p>
+</div>
+
 ## Features
 
 ### Drawing Tools
